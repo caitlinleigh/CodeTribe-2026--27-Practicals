@@ -1,0 +1,16 @@
+Algorithm steps for a calculator.
+
+ 1 : select your first input value .
+ 2 : choose and select your desired arithmetic operator .
+ 3 : than choose a second input value .
+ 4 : place the second value next to the operator .
+ 5 : finally press the equal sign to get an answer to your equation.
+
+ Arranging number values 
+
+ list = " 10, 7 , 100 ,32 , 669"
+
+ 1.Look and observe the number values .
+ 2.rearrange in descending numerical order ( biggest to smallest )
+ 3.move from one position to the right 
+ 4.REpeat the process for all values 
